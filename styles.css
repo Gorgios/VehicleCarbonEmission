@@ -1,0 +1,145 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #34495e;
+}
+
+input[type="number"], select {
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background-color: #3498db;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+.result {
+    margin-top: 25px;
+    padding: 15px;
+    background-color: #ecf0f1;
+    border-radius: 5px;
+    text-align: center;
+    color: #2c3e50;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.result-title {
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #34495e;
+    margin-bottom: 6px;
+}
+
+.result-emission {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #e74c3c;
+    margin-bottom: 8px;
+}
+
+.result-details {
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: #7f8c8d;
+}
+
+.hidden {
+    display: none;
+}
+
+fieldset {
+    margin-top: 20px;
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 5px;
+    color: #34495e;
+    position: relative;
+}
+
+input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+fieldset label {
+    position: relative;
+    padding-left: 30px;
+    cursor: pointer;
+    user-select: none;
+    display: block;
+    margin-bottom: 10px;
+    font-weight: normal;
+    color: #34495e;
+}
+
+fieldset label::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    border: 2px solid #3498db;
+    border-radius: 50%;
+    background: white;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+input[type="radio"]:checked + label::after {
+    content: "";
+    position: absolute;
+    left: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #3498db;
+}
+
+fieldset label:hover::before {
+    border-color: #2980b9;
+}

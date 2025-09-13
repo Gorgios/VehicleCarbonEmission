@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kalkulator emisji CO₂</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Kalkulator emisji CO₂</h1>
+        
+        <label for="fuelType">Wybierz rodzaj paliwa:</label>
+        <select id="fuelType">
+            <option value="diesel">Olej napędowy (diesel)</option>
+            <option value="benzyna">Benzyna</option>
+            <option value="lpg">LPG (autogaz)</option>
+        </select>
+        
+        <fieldset>
+            <legend>Metoda obliczenia emisji</legend>
+            
+            <input type="radio" id="method1" name="calcMethod" value="spalanie" checked />
+            <label for="method1">Podaj spalanie auta (l/100 km) i przejechane kilometry</label>
+            
+            <input type="radio" id="method2" name="calcMethod" value="zuzycie" />
+            <label for="method2">Podaj ilość zużytego paliwa (litry)</label>
+        </fieldset>
+        
+        <div id="method1inputs" class="methodInputs">
+            <label for="consumption">Spalanie auta (l/100 km):</label>
+            <input type="number" id="consumption" min="0" step="0.01" placeholder="np. 6.5" />
+            
+            <label for="distance">Przejechane kilometry (km):</label>
+            <input type="number" id="distance" min="0" step="1" placeholder="np. 150" />
+        </div>
+        
+        <div id="method2inputs" class="methodInputs hidden">
+            <label for="fuelAmount">Ilość zużytego paliwa (litry):</label>
+            <input type="number" id="fuelAmount" min="0" step="0.01" placeholder="np. 20" />
+        </div>
+        
+        <button id="calculateBtn">Oblicz emisję CO₂</button>
+        
+        <div id="result" class="result"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
